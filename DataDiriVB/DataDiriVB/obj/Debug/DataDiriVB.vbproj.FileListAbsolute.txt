@@ -1,0 +1,11 @@
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\obj\Debug\DataDiriVB.vbproj.AssemblyReference.cache
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\obj\Debug\DataDiriVB.Resources.resources
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\obj\Debug\DataDiriVB.vbproj.GenerateResource.cache
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\obj\Debug\DataDiriVB.vbproj.CoreCompileInputs.cache
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\bin\Debug\DataDiriVB.exe.config
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\bin\Debug\DataDiriVB.exe
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\bin\Debug\DataDiriVB.pdb
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\bin\Debug\DataDiriVB.xml
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\obj\Debug\DataDiriVB.exe
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\obj\Debug\DataDiriVB.xml
+C:\Tugas_PemogramanVisual\DataDiriVB\DataDiriVB\obj\Debug\DataDiriVB.pdb

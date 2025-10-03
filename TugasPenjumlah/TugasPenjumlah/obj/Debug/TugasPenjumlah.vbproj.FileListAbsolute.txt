@@ -1,0 +1,11 @@
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\obj\Debug\TugasPenjumlah.vbproj.AssemblyReference.cache
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\obj\Debug\TugasPenjumlah.Resources.resources
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\obj\Debug\TugasPenjumlah.vbproj.GenerateResource.cache
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\obj\Debug\TugasPenjumlah.vbproj.CoreCompileInputs.cache
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\bin\Debug\TugasPenjumlah.exe.config
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\bin\Debug\TugasPenjumlah.exe
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\bin\Debug\TugasPenjumlah.pdb
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\bin\Debug\TugasPenjumlah.xml
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\obj\Debug\TugasPenjumlah.exe
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\obj\Debug\TugasPenjumlah.xml
+C:\Tugas_PemogramanVisual\TugasPenjumlah\TugasPenjumlah\obj\Debug\TugasPenjumlah.pdb
